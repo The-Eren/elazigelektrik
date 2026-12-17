@@ -4,8 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Elazığ Acil Elektrik Arıza & Teknik Servis | 7/24 Hızlı Usta</title>
-  <meta name="description" content="Elazığ merkez ve tüm mahallelerinde 7/24 acil elektrik arıza, sigorta tamiri, avize montajı ve kablolama hizmeti. Hemen ara! Elazığ elektrikçi. Elazığ merkez ve tüm mahallelerinde 7/24 acil elektrikçi; elektrik arızası, sigorta kutusu yenileme, priz & anahtar montajı ve pano bakımı. Elektrikçi Elazığ. Güvenilir usta, hemen ara!">
-  
+  <meta name="description" content="Elazığ'da 7/24 acil elektrik arıza servisi. Sigorta, avize montajı, priz ve tesisat işleri 25-35 dk'da kapınızda. Hemen ara: 0535 468 17 62">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#080d1a">
+
+  <!-- Canonical & Sosyal Paylaşım (domain alınca SITE_URL değişecek) -->
+  <link rel="canonical" href="https://the-eren.github.io/elazigelektrik/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Elazığ Elektrik">
+  <meta property="og:title" content="Elazığ Acil Elektrik Arıza & Teknik Servis | 7/24">
+  <meta property="og:description" content="Elazığ'da 7/24 acil elektrikçi. 25-35 dakikada kapınızda, garantili işçilik. Hemen ara: 0535 468 17 62">
+  <meta property="og:url" content="https://the-eren.github.io/elazigelektrik/">
+  <meta property="og:image" content="https://the-eren.github.io/elazigelektrik/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Elazığ Acil Elektrik Arıza & Teknik Servis | 7/24">
+  <meta name="twitter:description" content="Elazığ'da 7/24 acil elektrikçi. 25-35 dakikada kapınızda, garantili işçilik.">
+  <meta name="twitter:image" content="https://the-eren.github.io/elazigelektrik/logo.png">
+
   <!-- Favicon / SVG -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23f59e0b'><path d='M13 2L3 14h7v8l10-12h-7z'/></svg>">
 
@@ -17,65 +33,87 @@
       document.documentElement.classList.add('dark');
     }
   </script>
-<!-- Yerel İşletme (Schema) Kodu -->
+
+  <!-- Yerel İşletme (Schema.org - Electrician) -->
   <script type="application/ld+json">
   {
-   "@context": "https://schema.org",
+    "@context": "https://schema.org",
     "@type": "Electrician",
-    "name": "Elazığ Elektrikçi ve Acil Arıza Servisi",
-    "url": "https://the-eren.github.io/elazigelektrik",
+    "@id": "https://the-eren.github.io/elazigelektrik/#isletme",
+    "name": "Elazığ Elektrik - Acil Mobil Servis",
+    "alternateName": "Elazığ Elektrikçi ve Acil Arıza Servisi",
+    "description": "Elazığ merkez ve tüm mahallelerinde 7/24 acil elektrik arıza, sigorta tamiri, avize montajı, priz ve kablolama hizmeti.",
+    "url": "https://the-eren.github.io/elazigelektrik/",
     "image": "https://the-eren.github.io/elazigelektrik/logo.png",
+    "logo": "https://the-eren.github.io/elazigelektrik/logo.png",
     "telephone": "+905354681762",
     "priceRange": "₺₺",
+    "currenciesAccepted": "TRY",
+    "paymentAccepted": "Nakit, Kredi Kartı, Havale/EFT",
+    "knowsLanguage": "tr",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Elazığ",
       "addressRegion": "Elazığ",
       "addressCountry": "TR"
-    }
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 38.674,
+      "longitude": 39.223
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Elazığ" },
+      { "@type": "Place", "name": "Ataşehir Mahallesi" },
+      { "@type": "Place", "name": "Çaydaçıra Mahallesi" },
+      { "@type": "Place", "name": "Doğukent Mahallesi" },
+      { "@type": "Place", "name": "Abdullahpaşa Mahallesi" },
+      { "@type": "Place", "name": "Sürsürü Mahallesi" },
+      { "@type": "Place", "name": "Hilalkent" },
+      { "@type": "Place", "name": "Olgunlar Mahallesi" },
+      { "@type": "Place", "name": "İzzetpaşa Mahallesi" },
+      { "@type": "Place", "name": "Rüstempaşa Mahallesi" },
+      { "@type": "Place", "name": "Fevzi Çakmak Mahallesi" }
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+905354681762",
+      "contactType": "customer service",
+      "availableLanguage": "Turkish",
+      "areaServed": "TR"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Elektrik Hizmetleri",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sigorta Arızası ve Pano Bakımı", "url": "https://the-eren.github.io/elazigelektrik/sigorta-arizasi/" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Avize, Aplik ve LED Montajı", "url": "https://the-eren.github.io/elazigelektrik/avize-montaji/" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Priz, Anahtar ve Kablo Tesisatı", "url": "https://the-eren.github.io/elazigelektrik/priz-tamiri/" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "İnternet / Ethernet Kablolama", "url": "https://the-eren.github.io/elazigelektrik/kablo-tesisati/" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "7/24 Acil Elektrikçi", "url": "https://the-eren.github.io/elazigelektrik/acil-elektrikci/" } }
+      ]
+    },
+    "sameAs": [
+      "https://g.page/r/GOOGLE_BUSINESS_PROFIL_LINKI"
+    ]
   }
   </script>
-  
-  <!-- Google Font: Plus Jakarta Sans -->
+
+  <!-- Google Font: Plus Jakarta Sans (sadece gerekli ağırlıklar) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Tailwind CSS CDN (Class-based dark mode) -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              dark: '#080d1a',
-              card: '#0f172a',
-              cardHover: '#162038',
-              border: '#1e293b',
-              accent: '#f59e0b',
-              accentHover: '#d97706',
-              wa: '#22c55e',
-              waHover: '#16a34a'
-            }
-          }
-        }
-      }
-    }
-  </script>
-  <style>
-    /* Safe-area padding for modern mobile devices (iOS notch/home indicator) */
-    .pb-safe {
-      padding-bottom: env(safe-area-inset-bottom, 1rem);
-    }
-    .tap-highlight-none {
-      -webkit-tap-highlight-color: transparent;
-    }
-  </style>
+  <!-- Derlenmiş Tailwind CSS (CDN kaldırıldı) -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-slate-50 dark:bg-brand-dark text-slate-800 dark:text-slate-100 font-sans antialiased selection:bg-amber-500 selection:text-slate-950 pb-28 md:pb-12 transition-colors duration-200">
 
@@ -105,7 +143,7 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
       
       <!-- Logo / Title -->
-      <a href="#" class="flex items-center gap-2.5 group">
+      <a href="./" class="flex items-center gap-2.5 group" aria-label="Elazığ Elektrik ana sayfa">
         <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-500 dark:text-amber-400 group-hover:scale-105 transition-transform duration-200">
           <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
             <path d="M13 2L3 14h7v8l10-12h-7z"/>
@@ -282,14 +320,14 @@
               </svg>
             </div>
             <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2 group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
-              Sigorta Arızası ve Pano Bakımı
+              <a href="sigorta-arizasi/" class="hover:underline decoration-2 underline-offset-4">Sigorta Arızası ve Pano Bakımı</a>
             </h3>
             <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
               Sürekli atan sigortalar, kaçak akım rölesi montajı, ana pano temizliği, yük dengelemesi ve eriyen klemens onarımı.
             </p>
           </div>
           <div class="pt-5 mt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center text-xs font-semibold text-amber-600 dark:text-amber-400/90">
-            <span>Yerinde Hızlı Değişim</span>
+            <span>Yerinde Hızlı Değişim</span><a href="sigorta-arizasi/" class="ml-auto inline-flex items-center gap-1 font-bold text-amber-700 dark:text-amber-300 hover:underline">İncele →</a>
           </div>
         </div>
 
@@ -302,14 +340,14 @@
               </svg>
             </div>
             <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2 group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
-              Avize, Aplik ve Led Montajı
+              <a href="avize-montaji/" class="hover:underline decoration-2 underline-offset-4">Avize, Aplik ve Led Montajı</a>
             </h3>
             <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
               Her türlü ağırlıkta tavan avizesi montajı, gizli tavan şerit LED döşeme, koridor aplikleri ve modern spot aydınlatma.
             </p>
           </div>
           <div class="pt-5 mt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center text-xs font-semibold text-amber-600 dark:text-amber-400/90">
-            <span>Düzgün ve Sağlam Montaj</span>
+            <span>Düzgün ve Sağlam Montaj</span><a href="avize-montaji/" class="ml-auto inline-flex items-center gap-1 font-bold text-amber-700 dark:text-amber-300 hover:underline">İncele →</a>
           </div>
         </div>
 
@@ -322,14 +360,14 @@
               </svg>
             </div>
             <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2 group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
-              Priz, Anahtar ve Kablo Tesisatı
+              <a href="priz-tamiri/" class="hover:underline decoration-2 underline-offset-4">Priz, Anahtar ve Kablo Tesisatı</a>
             </h3>
             <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
               Ark yapan veya yanan prizlerin değişimi, fırın/klima için müstakil hat çekimi, anahtar yenileme ve sıva altı tesisat onarımı.
             </p>
           </div>
           <div class="pt-5 mt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center text-xs font-semibold text-amber-600 dark:text-amber-400/90">
-            <span>TSE Standartlarında Malzeme</span>
+            <span>TSE Standartlarında Malzeme</span><a href="priz-tamiri/" class="ml-auto inline-flex items-center gap-1 font-bold text-amber-700 dark:text-amber-300 hover:underline">İncele →</a>
           </div>
         </div>
 
@@ -342,14 +380,14 @@
               </svg>
             </div>
             <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2 group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
-              İnternet / Ethernet Kablolama
+              <a href="kablo-tesisati/" class="hover:underline decoration-2 underline-offset-4">İnternet / Ethernet Kablolama</a>
             </h3>
             <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
               Bina giriş ankastre kutusundan daireye Cat6 kablo çekimi, kopuk sinyal onarımı, RJ45 jak çakımı ve modem hat testi.
             </p>
           </div>
           <div class="pt-5 mt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center text-xs font-semibold text-amber-600 dark:text-amber-400/90">
-            <span>Kayıpsız Hızlı Bağlantı</span>
+            <span>Kayıpsız Hızlı Bağlantı</span><a href="kablo-tesisati/" class="ml-auto inline-flex items-center gap-1 font-bold text-amber-700 dark:text-amber-300 hover:underline">İncele →</a>
           </div>
         </div>
 
